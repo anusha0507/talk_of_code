@@ -1,0 +1,272 @@
+@media (max-width: 768px) {
+  .homepage-section {
+    flex-direction: column;
+  }
+  .homefirsttext {
+    width: 100% !important;
+  }
+  .homefirstimage {
+    height: 50% !important;
+  }
+  .WelcomeText {
+    width: 100% !important;
+  }
+  .swiper-slide {
+    display: flex;
+    justify-content: center;
+  }
+  .codechatgpt {
+    flex-direction: column;
+  }
+  .chatgpt {
+    width: 100% !important;
+  }
+
+  .question-box {
+    width: 100% !important;
+  }
+  .container {
+    justify-content: start !important;
+    margin: 0;
+  }
+  .user-tile {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .News {
+    flex-direction: column;
+  }
+  .gg {
+    width: 100% !important;
+    margin: 0;
+    text-align: center;
+  }
+  .Explrebutton {
+    width: 100%;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+  }
+  .Banner {
+    margin-top: 2rem;
+  }
+  .Accordian1 {
+    margin: 0rem 10px 0rem 10px;
+    width: 100% !important;
+  }
+  .footer {
+    width: 100%;
+  }
+  .footerparent {
+    flex-direction: column;
+  }
+  .footer-brand {
+    width: 100% !important;
+  }
+  .footerlinks {
+    width: 100% !important;
+  }
+
+  .homemaindiv {
+    flex-direction: column;
+  }
+  .categorydiv {
+    display: flex;
+  }
+  .categorydiv h2 {
+    display: none;
+  }
+  .cat {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center;
+  }
+
+  .pricerange h2 {
+    display: none;
+  }
+  .AskQuestion {
+    position: fixed;
+    top: 85%;
+    right: 1%;
+    z-index: 2;
+  }
+
+  .catparent {
+    width: 100% !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .productsparent {
+    width: 100% !important;
+  }
+  .paroducts {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .boxlayoutproducts {
+    width: 80% !important ;
+  }
+  .probuttons {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .searchbutton {
+    width: 80% !important;
+  }
+  .questioncontainer {
+    width: 95% !important;
+  }
+  .profilediv {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .usermenu {
+    width: 90% !important;
+    justify-content: center;
+  }
+  .tabs {
+    width: 100% !important;
+  }
+  .photobutton {
+    justify-content: center !important;
+  }
+  .TabPanePersonalInfo {
+    flex-direction: column !important;
+  }
+  .userinputform {
+    width: 100% !important;
+  }
+  .userproductsdiv,
+  .createproductdiv,
+  .userquestiondiv,
+  .usercontributiondiv,
+  .categorycreatediv,
+  .adminprodutsdiv,
+  .responsivestyles {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .userprocuts {
+    width: 100% !important;
+  }
+  .createproduct {
+    width: 100% !important;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  .tab1questions {
+    margin-top: 0rem !important;
+    width: 100% !important;
+  }
+  .usercontributions {
+    width: 100% !important;
+  }
+
+  .categoryshowdiv {
+    width: 100% !important;
+    justify-content: center;
+  }
+  .adminproducts {
+    width: 100% !important;
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .width100 {
+    width: 80% !important;
+  }
+  .width1000 {
+    width: 100% !important;
+  }
+  .width90 {
+    width: 90% !important;
+  }
+  .width50 {
+    width: 50% !important;
+  }
+  .width70 {
+    width: 70% !important;
+  }
+  .margintop {
+    margin-top: 12rem;
+  }
+  .margintop2 {
+    margin-top: 6rem;
+  }
+  .marginbottom {
+    margin-bottom: 4rem;
+  }
+  .jtc {
+    justify-content: center;
+  }
+  .jtb {
+    justify-content: space-between;
+  }
+  .alc {
+    align-items: center;
+  }
+  .ViewIcon {
+    margin-right: 1rem;
+  }
+  .padding {
+    padding: 0px 5px 0px 5px;
+  }
+  .directionrev {
+    flex-direction: column-reverse;
+  }
+  .username {
+    position: static;
+  }
+  .tc {
+    text-align: center;
+  }
+  .deleteicon {
+    color: red;
+    position: absolute;
+    top: 80%;
+    right: 2%;
+  }
+
+  .Editicon {
+    color: darkblue;
+    position: absolute;
+
+    top: 80%;
+    right: 7%;
+  }
+  .UserAnswerCard {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: relative;
+    background-color: #ffffff;
+  }
+  .auto {
+    margin: auto;
+  }
+  .displayno {
+    display: none !important;
+  }
+  .navbar-toggler {
+    border: none; /* Optional: Remove border around the hamburger icon */
+  }
+  .navbar-toggler-icon {
+    background-color: white; /* Change the color to white */
+  }
+  .flex-row {
+    flex-direction: row !important;
+  }
+
+  .margin {
+    margin-top: 25rem;
+  }
+  .hauto {
+    height: auto !important;
+  }
+}
